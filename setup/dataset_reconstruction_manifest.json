@@ -1,0 +1,59 @@
+{
+  "dataset_title": "Heart Disease Prediction Dataset 2026",
+  "dataset_author": "Mohan Krishna Thalla",
+  "publisher_commit": "93210d47eabc1d4ac580756c4b71f6af4bc4a428",
+  "publisher_download_url": "https://raw.githubusercontent.com/mohan13krishna/Heart-Disease-Prediction-Dataset-2026/93210d47eabc1d4ac580756c4b71f6af4bc4a428/heart_disease_prediction_2026.csv",
+  "publisher_readme_url": "https://github.com/mohan13krishna/Heart-Disease-Prediction-Dataset-2026/blob/93210d47eabc1d4ac580756c4b71f6af4bc4a428/README.md",
+  "software_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1"
+  },
+  "files": {
+    "data/clean_data.csv": {
+      "size_bytes": 12201648,
+      "sha256": "b22e1f3d49eaeba035077333013349d6e809e324083eeb96acbac685bb1052e3",
+      "method": "Exact dataset reconstruction"
+    },
+    "data/raw_data.csv": {
+      "size_bytes": 12401669,
+      "sha256": "34ba7205d95f3ffed5b707c763068be0d3a91ba0ac50fe97e13500ef718e47c8",
+      "method": "Publisher download"
+    },
+    "data/shap_background_indices.npy": {
+      "size_bytes": 8128,
+      "sha256": "d3d06301f4f0c9e7ff7228f3ad369afa9732a4fdb41ff66884471fee103bb8a5",
+      "method": "Independent Pandas sampling"
+    },
+    "data/shap_explanation_indices.npy": {
+      "size_bytes": 16128,
+      "sha256": "09b66f7ceb7c0991be1b272b50a4f2b3caef3b814f0d5fb39f8e3cfc971dbaf8",
+      "method": "Independent Pandas sampling"
+    },
+    "data/test_indices.npy": {
+      "size_bytes": 160128,
+      "sha256": "5d575e48d48aa6452a1b3e29e71b608c0ba58683e542009cbc2d30b4db5053a7",
+      "method": "Independent split reconstruction"
+    },
+    "data/train_indices.npy": {
+      "size_bytes": 640128,
+      "sha256": "ea8376ce8cc4c8b159b3a91371e68ddeead18c008fdb3e5cb6f8e8d67be96c12",
+      "method": "Independent split reconstruction"
+    },
+    "specification_shap_500/data/background_indices.npy": {
+      "size_bytes": 8128,
+      "sha256": "d3d06301f4f0c9e7ff7228f3ad369afa9732a4fdb41ff66884471fee103bb8a5",
+      "method": "Reconstructed development sample"
+    },
+    "specification_shap_500/data/explanation_indices.npy": {
+      "size_bytes": 4128,
+      "sha256": "fe9002c077e54b80def4788db55aa502222c5a3210dd2a76a5d72aa783037ad8",
+      "method": "Reconstructed historical sample subset"
+    },
+    "specification_shap_500/data/original_sample_positions.npy": {
+      "size_bytes": 4128,
+      "sha256": "24ccfebe930e9df24e116dbb6d27846ddc9c4526db51e035bd2fd5cabe4b0141",
+      "method": "Seed-based reconstruction"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+Validation Component,Result
+Original strict evidence files passed,5/6
+Original strict fields passed,58/59
+Reviewed substantive evidence files,6/6
+Reviewed substantive fields,58/58
+Reclassified metadata fields,1
+Accepted summary metadata differences,5
+Historical warnings,9
+Reproduced warnings,7
+Matched warning occurrences,7
+Historical-only warning occurrences,2
+Reproduced-only warning occurrences,0
+New warning types,0
+Exact warning equivalence,False
+Warning review decision,ACCEPTED
+Model configurations verified,9/9
+Predictions reproduced,180000
+Metric checks,63/63
+Confusion count checks,36/36
+Combined metric and count checks,99/99
+Maximum probability error,1.1102230246251563e-16
+Maximum metric error,8.326672684688674e-17
+Numerical tolerance,1e-08
+Numerical tolerances changed,False
+Original strict results preserved,True
+Clean notebook fingerprint matched,True
+Models retrained,0
+Inference repeated,0
+Original research files written,0
+Release workspace files written,0
+Verification Time UTC,2026-11-27T19:06:35.469442+00:00
+Overall Status,PASS WITH DOCUMENTED RUNTIME DIFFERENCES

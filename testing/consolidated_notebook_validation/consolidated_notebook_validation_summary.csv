@@ -1,0 +1,38 @@
+Validation Component,Result
+Clean repository notebooks,4/4
+Notebook fingerprint matches,4/4
+Total notebook cells,72
+Code cells,42
+Markdown cells,30
+Total notebook bytes,308884
+Consolidated static checks,44/44
+Validation evidence folders,4/4
+Validation inventory files,8
+Standard inventory schemas,6
+Nonstandard inventory schemas,2
+Schema mappings verified,8/8
+Reference fingerprint checks,56/56
+Inventory files snapshotted,8
+Complete evidence snapshot files,64
+Saved validation summaries readable,4/4
+Historical preservation summary,8/8
+Original inventory files modified,0
+Models retrained,0
+Inference repeated,0
+Original research files written,0
+Release workspace files written,0
+Verification UTC,2026-11-27T19:19:21.967430+00:00
+Status,CONSOLIDATED READ-ONLY VERIFICATION PASS
+Missing evidence files,0
+Unexpected evidence files,0
+Failed reference fingerprint checks,0
+Original strict reproducibility comparison,5/6 files; 58/59 fields
+Reviewed substantive reproducibility comparison,6/6 files; 58/58 fields
+New reproducibility warning types,0
+Numerical tolerances changed,False
+Full model training reproduction,NOT PERFORMED
+Public accessibility,PENDING
+Dataset licensing,PENDING
+Final privacy inspection,PENDING
+Consolidated evidence generation UTC,2026-11-27T19:21:20.313742+00:00
+Final notebook validation decision,PASS WITH DOCUMENTED LIMITATIONS

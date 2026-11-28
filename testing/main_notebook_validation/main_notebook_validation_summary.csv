@@ -1,0 +1,2 @@
+Validation Timestamp UTC,Notebook,Execution Mode,Required Input Files,Missing Input Files,Software Version Differences,Total Equivalence Checks,Passed Checks,Failed Checks,Prediction Records Compared,Maximum Reported Numerical Difference,Numerical Tolerance,Full Training Validation,Validation Status
+2026-11-27T16:11:02.615497+00:00,01_Heart_Disease_Prediction.ipynb,evaluate,28,0,0,9,9,0,180000,0.0,1e-08,Not performed,PASS

@@ -1,0 +1,10 @@
+Model,Feature Group,Number of Features,Mean CV ROC-AUC,CV Standard Deviation,Best Parameters
+Logistic Regression,A,16,0.8371630306047392,0.0020089839897191,{'classifier__C': 10}
+Logistic Regression,B,22,0.8513455208669457,0.0016344870791736,{'classifier__C': 1}
+Logistic Regression,C,24,0.8527419795866583,0.0016510580195139,{'classifier__C': 0.1}
+Random Forest,A,16,0.8310798560065169,0.002121516838591,"{'classifier__max_depth': None, 'classifier__min_samples_leaf': 5}"
+Random Forest,B,22,0.841948904761223,0.0015462600323483,"{'classifier__max_depth': None, 'classifier__min_samples_leaf': 5}"
+Random Forest,C,24,0.8434538107556522,0.0018537704190754,"{'classifier__max_depth': None, 'classifier__min_samples_leaf': 5}"
+XGBoost,A,16,0.8354344957756744,0.0018917021029319,"{'classifier__learning_rate': 0.05, 'classifier__max_depth': 3, 'classifier__n_estimators': 300}"
+XGBoost,B,22,0.8487392924990163,0.001865004744254,"{'classifier__learning_rate': 0.1, 'classifier__max_depth': 3, 'classifier__n_estimators': 200}"
+XGBoost,C,24,0.849953351128228,0.0018613453830391,"{'classifier__learning_rate': 0.1, 'classifier__max_depth': 3, 'classifier__n_estimators': 200}"

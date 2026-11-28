@@ -1,0 +1,227 @@
+{
+  "manifest_version": 1,
+  "expected_file_count": 44,
+  "publication_approved": false,
+  "files": [
+    {
+      "relative_path": "figures/all_models_confusion_matrices.png",
+      "size_bytes": 391362,
+      "sha256": "f0a9fb42edf592f8ea0bbbed529be244d0b5b71f3d8f322d26977c0c6de6f49e"
+    },
+    {
+      "relative_path": "figures/bootstrap_confidence_intervals.png",
+      "size_bytes": 220743,
+      "sha256": "91d93dcadb913b1604f7f92694a4500730f7ccc4cc50d8cccad6305c7c7961e6"
+    },
+    {
+      "relative_path": "figures/calibration_curves_by_model.png",
+      "size_bytes": 468820,
+      "sha256": "64b77b7296b410f9ceb0b25dea1d9f5c16f214278820b07b71e17ad4e7a53d49"
+    },
+    {
+      "relative_path": "figures/incremental_roc_auc_improvements.png",
+      "size_bytes": 170667,
+      "sha256": "41fc6860e8e779ff2a1aaba294bd937c25eec8831da7f5a7680a2b44c4aa3aa8"
+    },
+    {
+      "relative_path": "figures/roc_curves_by_model.png",
+      "size_bytes": 435729,
+      "sha256": "67f393f7d4d3220566cc641685dee762033409e80961a56f9813dc0437bb69f4"
+    },
+    {
+      "relative_path": "figures/shap_beeswarm_lifestyle.png",
+      "size_bytes": 303798,
+      "sha256": "5afae74bc1de9ef4c86849aa3a7c928f44214ec842060bdd13f3cfa3b35836b4"
+    },
+    {
+      "relative_path": "figures/shap_beeswarm_top20.png",
+      "size_bytes": 484603,
+      "sha256": "f38380881575ae74eb94d8ef25569a16631977515e169da4f628569558109209"
+    },
+    {
+      "relative_path": "figures/shap_beeswarm_wearable.png",
+      "size_bytes": 216896,
+      "sha256": "253667b423fc685e5bcf5e8aa205549b699dcddccd6cb9f87cbcf019bafe24e5"
+    },
+    {
+      "relative_path": "figures/shap_original_feature_importance.png",
+      "size_bytes": 273091,
+      "sha256": "46617016af86388f2e17089971bfc646d65b9a5d4343616f30065272e8522168"
+    },
+    {
+      "relative_path": "figures/shap_transformed_feature_importance.png",
+      "size_bytes": 400640,
+      "sha256": "38eadf87b5e86c4216a1c354d4445428a51456ac0c68c7afce5aa7269e393385"
+    },
+    {
+      "relative_path": "figures/shap_waterfall_false_negative.png",
+      "size_bytes": 292927,
+      "sha256": "a001f2643115ddb695a8b83a57cdd6946279c91c970fa64e8072dc349a294222"
+    },
+    {
+      "relative_path": "figures/shap_waterfall_false_positive.png",
+      "size_bytes": 287632,
+      "sha256": "91c02d0bdde42d0ec99a92effb411edaefb70f32474e06130e38283b423ff0ad"
+    },
+    {
+      "relative_path": "figures/shap_waterfall_true_negative.png",
+      "size_bytes": 295280,
+      "sha256": "17f5e53201921ececfda8db6d2e5247d7acb97ef045af73091f1471ddedd7937"
+    },
+    {
+      "relative_path": "figures/shap_waterfall_true_positive.png",
+      "size_bytes": 293732,
+      "sha256": "8845198511400313c24367c70c6064961ab4b15def37fba55cc14e2d57e2d24e"
+    },
+    {
+      "relative_path": "results/baseline_results.csv",
+      "size_bytes": 124,
+      "sha256": "ca370a1bed598069b06ef838d0c3476dc04a8da56706efd28338746c879f69b7"
+    },
+    {
+      "relative_path": "results/bootstrap_confidence_intervals.csv",
+      "size_bytes": 1166,
+      "sha256": "d70cd71892ab1bf5033d305109204fba0a374ef480055ab3fb24bbdbff551113"
+    },
+    {
+      "relative_path": "results/bootstrap_sample_differences.csv",
+      "size_bytes": 132033,
+      "sha256": "1acd37a642cd1323cda08958c0e9f125306a689199bca3e6a67aae21db5d320d"
+    },
+    {
+      "relative_path": "results/calibration_results.csv",
+      "size_bytes": 6784,
+      "sha256": "1dcd0a91957b72e2f707330b4c7d0070d47c384d02c18d2da068b1b34f40d5d0"
+    },
+    {
+      "relative_path": "results/cv_summary.csv",
+      "size_bytes": 1170,
+      "sha256": "eb24dbd0774c323976685e5ba91e3bf7ef08dfe49a7c8589559c64098e52ba54"
+    },
+    {
+      "relative_path": "results/feature_group_comparison.csv",
+      "size_bytes": 1685,
+      "sha256": "627b4f474ef13ea41a692fe134cf6b4935c3cc86788a83fa39aa5c8735427bac"
+    },
+    {
+      "relative_path": "results/final_test_results.csv",
+      "size_bytes": 1563,
+      "sha256": "87e6e92bf0d14db9085f4e2b8eb355af838857b0c44837516dfaa0f0d58a860c"
+    },
+    {
+      "relative_path": "results/logistic_regression_group_A_cv.csv",
+      "size_bytes": 1861,
+      "sha256": "8b2f808762df15f73841f7c2804a13bb76d36081900cd387b95dfdcd2b9427ab"
+    },
+    {
+      "relative_path": "results/logistic_regression_group_B_cv.csv",
+      "size_bytes": 1867,
+      "sha256": "70455a39bf8b655bc2a0e86e083fc98ea33b142fe1a6edfe10ac465d4072d357"
+    },
+    {
+      "relative_path": "results/logistic_regression_group_C_cv.csv",
+      "size_bytes": 1869,
+      "sha256": "b698a4f4be34f58c8c360e18138f55ae77d96a2237c94820fe06b8b954371a47"
+    },
+    {
+      "relative_path": "results/random_forest_group_A_cv.csv",
+      "size_bytes": 1968,
+      "sha256": "0aa49eb0cd958a5b22bd73edbec4a08c4d0c97148f6097426e3bf58288247d2d"
+    },
+    {
+      "relative_path": "results/random_forest_group_B_cv.csv",
+      "size_bytes": 1992,
+      "sha256": "7d122501ab4edc0964fa1a42318ba50e7acfe013b7a94f397e16d46aac623637"
+    },
+    {
+      "relative_path": "results/random_forest_group_C_cv.csv",
+      "size_bytes": 1961,
+      "sha256": "e8ea3fdce2040bd0cfb31ab1604a3872fbf410bc67075f87bca0c5fb58446dd8"
+    },
+    {
+      "relative_path": "results/selected_shap_model.csv",
+      "size_bytes": 179,
+      "sha256": "67ab60995ef52317060d2bb19289ee56d3c56e3fb4749aa6f5ec1d35087d6cac"
+    },
+    {
+      "relative_path": "results/shap_original_feature_importance.csv",
+      "size_bytes": 1932,
+      "sha256": "71cfb25ec0f2cda09a9e5c0d49065a24aef6170b51f34ca350969ef8937a117f"
+    },
+    {
+      "relative_path": "results/shap_original_feature_mapping.csv",
+      "size_bytes": 1759,
+      "sha256": "401b10b430f82b279d79c8ef76d411a7f29840008fd061ddd6564baeec2dcc7c"
+    },
+    {
+      "relative_path": "results/xgboost_group_A_cv.csv",
+      "size_bytes": 2251,
+      "sha256": "5f60d0bb5a1124d5a50eba268c40abcb2a8a8f1cc2dc9a789ac3877c22fb25d1"
+    },
+    {
+      "relative_path": "results/xgboost_group_B_cv.csv",
+      "size_bytes": 2251,
+      "sha256": "c486c4b3851afa24e5535a231f0dde31fb47de9b1a25809a9353d319472ed1a7"
+    },
+    {
+      "relative_path": "results/xgboost_group_C_cv.csv",
+      "size_bytes": 2247,
+      "sha256": "fccd4fa808a39e2b9000e98221c5328ae5f4733e17e30d0193522bd248d47db5"
+    },
+    {
+      "relative_path": "specification_shap_500/figures/shap_beeswarm_lifestyle.png",
+      "size_bytes": 394704,
+      "sha256": "1413a8b19f0d1a8512e4ca5239d1e9d08755478fea4dca5071b7c922a1979ba6"
+    },
+    {
+      "relative_path": "specification_shap_500/figures/shap_beeswarm_top20.png",
+      "size_bytes": 532087,
+      "sha256": "f508cfb8f5cc04aa9ddf80401b95dabf072ca71a555beb8ecd94c1972a0e2a00"
+    },
+    {
+      "relative_path": "specification_shap_500/figures/shap_beeswarm_wearable.png",
+      "size_bytes": 218766,
+      "sha256": "bc61fc16dd3f4b8a7f75da24d2aeeb5fb8d524473c6350a5baf453e56a43976c"
+    },
+    {
+      "relative_path": "specification_shap_500/figures/shap_original_feature_importance.png",
+      "size_bytes": 284454,
+      "sha256": "a45aa9e4a0aa6402fe73cbf99e554cf86c3503270821c292744b1f202766c11b"
+    },
+    {
+      "relative_path": "specification_shap_500/figures/shap_transformed_feature_importance.png",
+      "size_bytes": 315836,
+      "sha256": "555abb562a40a94588cc6b88af5847d5687d8e6517482969bdf249adfe0cb6d8"
+    },
+    {
+      "relative_path": "specification_shap_500/figures/shap_waterfall_false_negative.png",
+      "size_bytes": 402278,
+      "sha256": "9f07967425775358ffa1bf10cf35c2634dbeab27a5d90598ae862eaf1e21767a"
+    },
+    {
+      "relative_path": "specification_shap_500/figures/shap_waterfall_false_positive.png",
+      "size_bytes": 390512,
+      "sha256": "0e5c2a539f5b1c4ad9d385c69a581645d52baaba02f8edf924cc983ab96ebc9f"
+    },
+    {
+      "relative_path": "specification_shap_500/figures/shap_waterfall_true_negative.png",
+      "size_bytes": 383799,
+      "sha256": "87597c2bcabf242cacb8b48df639ec1457d10eab3917fa501c60b4e71f7f0e01"
+    },
+    {
+      "relative_path": "specification_shap_500/figures/shap_waterfall_true_positive.png",
+      "size_bytes": 384268,
+      "sha256": "bc8eb8f17b8d2ee232b936f710c6394a3b1c25faaa2aee97ce048b24391b22ad"
+    },
+    {
+      "relative_path": "specification_shap_500/results/shap_original_feature_importance.csv",
+      "size_bytes": 1914,
+      "sha256": "f68de8c890293ddb58a547bc26f6a07cdbbda4769bf3722bf9b55800fa0780b4"
+    },
+    {
+      "relative_path": "specification_shap_500/results/shap_transformed_feature_importance.csv",
+      "size_bytes": 3161,
+      "sha256": "9392107a95cfc49d92e2095874cbce236556473012073fd097efae5ca1803f67"
+    }
+  ]
+}

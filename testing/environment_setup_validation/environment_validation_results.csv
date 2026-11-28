@@ -1,0 +1,30 @@
+Check,Status,Details
+Python major/minor version,PASS,3.13.18
+numpy version,PASS,Expected=2.4.6; Installed=2.4.6
+numpy import,PASS,numpy
+pandas version,PASS,Expected=2.2.3; Installed=2.2.3
+pandas import,PASS,pandas
+scipy version,PASS,Expected=1.16.3; Installed=1.16.3
+scipy import,PASS,scipy
+scikit-learn version,PASS,Expected=1.6.1; Installed=1.6.1
+scikit-learn import,PASS,sklearn
+xgboost version,PASS,Expected=3.4.1; Installed=3.4.1
+xgboost import,PASS,xgboost
+shap version,PASS,Expected=0.54.1; Installed=0.54.1
+shap import,PASS,shap
+matplotlib version,PASS,Expected=3.10.0; Installed=3.10.0
+matplotlib import,PASS,matplotlib
+seaborn version,PASS,Expected=0.13.2; Installed=0.13.2
+seaborn import,PASS,seaborn
+joblib version,PASS,Expected=1.6.0; Installed=1.6.0
+joblib import,PASS,joblib
+Pillow version,PASS,Expected=11.3.0; Installed=11.3.0
+Pillow import,PASS,PIL
+tqdm version,PASS,Expected=4.67.3; Installed=4.67.3
+tqdm import,PASS,tqdm
+NumPy numerical operation,PASS,Mean of test array
+Pandas DataFrame operation,PASS,"(3, 1)"
+SciPy sigmoid operation,PASS,0.5
+Scikit-learn metric operation,PASS,1.0
+Scikit-learn stratified splitting,PASS,Train=16; Test=4
+Pillow image operation,PASS,"(10, 10)"

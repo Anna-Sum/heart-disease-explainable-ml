@@ -1,0 +1,61 @@
+{
+  "documentation_generated_utc": "2026-11-27T19:40:52.208587+00:00",
+  "dataset_title": "Heart Disease Prediction Dataset 2026",
+  "dataset_author": "Mohan Krishna Thalla",
+  "kaggle_url": "https://www.kaggle.com/datasets/mohankrishnathalla/heart-disease-prediction-dataset-2026",
+  "publisher_repository": "https://github.com/mohan13krishna/Heart-Disease-Prediction-Dataset-2026",
+  "publisher_commit": "93210d47eabc1d4ac580756c4b71f6af4bc4a428",
+  "publisher_commit_date_utc": "2026-09-16T20:21:02Z",
+  "publisher_download_url": "https://raw.githubusercontent.com/mohan13krishna/Heart-Disease-Prediction-Dataset-2026/93210d47eabc1d4ac580756c4b71f6af4bc4a428/heart_disease_prediction_2026.csv",
+  "publisher_readme_url": "https://github.com/mohan13krishna/Heart-Disease-Prediction-Dataset-2026/blob/93210d47eabc1d4ac580756c4b71f6af4bc4a428/README.md",
+  "publisher_readme_sha256": "7e33d1b49f9fd5a2ee2b2c303e3fd6857e52d2b0e57237acd119aaa838e4f724",
+  "historical_kaggle_metadata_licence": "CC0: Public Domain",
+  "publisher_documentation_licence": "MIT with attribution",
+  "standalone_publisher_licence_file_found": false,
+  "licence_discrepancy_resolved": false,
+  "original_kaggle_download_version_verified": false,
+  "publisher_dataset_exact_match": true,
+  "raw_dataset": {
+    "rows": 100000,
+    "columns": 26,
+    "size_bytes": 12401669,
+    "sha256": "34ba7205d95f3ffed5b707c763068be0d3a91ba0ac50fe97e13500ef718e47c8"
+  },
+  "clean_dataset": {
+    "rows": 100000,
+    "columns": 25,
+    "excluded_column": "previous_heart_event",
+    "target": "heart_disease",
+    "size_bytes": 12201648,
+    "sha256": "b22e1f3d49eaeba035077333013349d6e809e324083eeb96acbac685bb1052e3",
+    "exact_reconstruction_verified": true
+  },
+  "partition_configuration": {
+    "development_size": 80000,
+    "test_size": 20000,
+    "test_fraction": 0.2,
+    "stratified": true,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "shap_sampling_configuration": {
+    "background_size": 1000,
+    "historical_explanation_size": 2000,
+    "primary_explanation_size": 500,
+    "pandas_random_state": 42,
+    "replace": false,
+    "primary_selection_generator": "numpy.random.default_rng",
+    "primary_selection_seed": 42,
+    "primary_selection_sorted": true,
+    "independent_index_reconstruction_verified": true
+  },
+  "verification_software_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1"
+  },
+  "raw_dataset_redistribution_planned": false,
+  "clean_dataset_redistribution_planned": false,
+  "clinical_validity_established": false,
+  "public_access_verified": false
+}

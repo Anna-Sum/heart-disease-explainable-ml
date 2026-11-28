@@ -1,0 +1,139 @@
+{
+  "manifest_version": 1,
+  "archive_filename": "heart_disease_supplementary_artefacts.zip",
+  "archive_size_bytes": 182347019,
+  "archive_sha256": "ff7073a45763c9246820c71d36d53699b5006de107248c17fffa676a75458e97",
+  "expected_file_count": 25,
+  "saved_model_count": 10,
+  "derived_evidence_count": 15,
+  "uncompressed_size_bytes": 900450551,
+  "publication_approved": false,
+  "distribution_status": "PRIVATE STAGING - RIGHTS PENDING",
+  "files": [
+    {
+      "relative_path": "data/shap_background_transformed.csv",
+      "size_bytes": 424933,
+      "sha256": "89fe210d91ff88b319f28d22e2bb18b7e0b40c1e84803d011eeffd9bb3fbf834"
+    },
+    {
+      "relative_path": "data/shap_explanation_transformed.csv",
+      "size_bytes": 848289,
+      "sha256": "10335c9d9624fd5f487393e25904d8cf3cb454fd288406d7d7cec17e8d26aca4"
+    },
+    {
+      "relative_path": "models/dummy_classifier.joblib",
+      "size_bytes": 1175,
+      "sha256": "e6d7395f44986b3bf1aeb51ab8a3b642afbb46bd3b60341a55058f79cf475600"
+    },
+    {
+      "relative_path": "models/logistic_regression_group_A.joblib",
+      "size_bytes": 5249,
+      "sha256": "6ef6db21d456e2cc4f2a08679a748d4a5af53b44e476fa809592bb4f07545cc4"
+    },
+    {
+      "relative_path": "models/logistic_regression_group_B.joblib",
+      "size_bytes": 6417,
+      "sha256": "a641672f1dbf5e1198ac851cbe928020f5ba0b0477ae7ade4ee37af64f00ba02"
+    },
+    {
+      "relative_path": "models/logistic_regression_group_C.joblib",
+      "size_bytes": 6593,
+      "sha256": "447444738bb117902865f68d93fd3edab97fe753b5db5a734d189a5f99bb6ed4"
+    },
+    {
+      "relative_path": "models/random_forest_group_A.joblib",
+      "size_bytes": 295029314,
+      "sha256": "a747a31810052bad3e2fb6562b94758bb818b36ffb888227bfe57c7ba5614842"
+    },
+    {
+      "relative_path": "models/random_forest_group_B.joblib",
+      "size_bytes": 296894290,
+      "sha256": "d6b7a094f9007fc8a494cd45f0b52457337bd409928b72904761cb22100ae632"
+    },
+    {
+      "relative_path": "models/random_forest_group_C.joblib",
+      "size_bytes": 294332914,
+      "sha256": "f3c15dec055311cf9867bcec6100d4c458c26abff3f975b71d28c874453d5b4b"
+    },
+    {
+      "relative_path": "models/xgboost_group_A.joblib",
+      "size_bytes": 365739,
+      "sha256": "f1265e38419e1575ac2c42db0d879a8f79b58f95212acbddf842963858f05d17"
+    },
+    {
+      "relative_path": "models/xgboost_group_B.joblib",
+      "size_bytes": 249662,
+      "sha256": "c773a214840ab6325296cd22e695646a55c8c5b8756580964060fb7ed7f774f8"
+    },
+    {
+      "relative_path": "models/xgboost_group_C.joblib",
+      "size_bytes": 249821,
+      "sha256": "76f885cb47a12893d4defa36fb724329953d69237b7e37130c0e167c5d8efe42"
+    },
+    {
+      "relative_path": "results/shap_base_values_group_C.npy",
+      "size_bytes": 16128,
+      "sha256": "bed8633de1e79f966a8b43df3e84dd00c06e4b1f439e78de7a284ea7d1973696"
+    },
+    {
+      "relative_path": "results/shap_local_validation.csv",
+      "size_bytes": 750,
+      "sha256": "0851b28246cc9f633dea716d8f2b0e39ff2ffabfae379d25020fe9cccb85a0c4"
+    },
+    {
+      "relative_path": "results/shap_original_feature_values.csv",
+      "size_bytes": 992836,
+      "sha256": "31c447085843b085f11555df20fc2abf6933e927050d8cb23baa41b42759c869"
+    },
+    {
+      "relative_path": "results/shap_selected_local_cases.csv",
+      "size_bytes": 356,
+      "sha256": "0c7b6dc501aa133926322c395b2d68d4f40d74d1505913e650c232be49cce709"
+    },
+    {
+      "relative_path": "results/shap_values_group_C.csv",
+      "size_bytes": 1767556,
+      "sha256": "d96191a1cf7902bb290395cff2a646f6e87ec43029bfcbd99f4eecafb4ff50df"
+    },
+    {
+      "relative_path": "results/shap_values_group_C.npy",
+      "size_bytes": 672128,
+      "sha256": "adca9ae6047ab111f7f27abab19bc9d2b159f9257906a5a90b3355fc2ad2708c"
+    },
+    {
+      "relative_path": "results/test_predictions.csv",
+      "size_bytes": 8135758,
+      "sha256": "4e3547f0d691898d81f2ac41a4e69538b05a5e10112c534c448ff3ff4275f654"
+    },
+    {
+      "relative_path": "specification_shap_500/data/transformed_explanation_data.csv",
+      "size_bytes": 211540,
+      "sha256": "65634409e86bf794a0d2e1eed2026e925b333d7b70085b2c248ae39a7fa59742"
+    },
+    {
+      "relative_path": "specification_shap_500/results/shap_base_values_500.npy",
+      "size_bytes": 4128,
+      "sha256": "313a3591c98275bcf5d1d1f07743f0876112e19fde6ee8a34135d725310ed9a6"
+    },
+    {
+      "relative_path": "specification_shap_500/results/shap_local_original_contributions.csv",
+      "size_bytes": 9669,
+      "sha256": "41f58f79bf8633613186b03b216bfffb7b7fdf0a49fe1f33ad6bdb310da5aaf4"
+    },
+    {
+      "relative_path": "specification_shap_500/results/shap_selected_local_cases.csv",
+      "size_bytes": 466,
+      "sha256": "b8732c1b529fc5c621cca6640e819c4680cc937a7c635fcd8c01d1b5fff54a61"
+    },
+    {
+      "relative_path": "specification_shap_500/results/shap_values_500.npy",
+      "size_bytes": 168128,
+      "sha256": "11392879f742cc26c7123b194d3f7104cc28931fb045674bfb913df5a4c74e11"
+    },
+    {
+      "relative_path": "specification_shap_500/testing/shap_prediction_validation.csv",
+      "size_bytes": 56712,
+      "sha256": "6b6e45650936c6a813de22257773edd601e178a28328edbf7b4823958e5c557c"
+    }
+  ]
+}

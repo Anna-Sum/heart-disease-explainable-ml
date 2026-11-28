@@ -1,0 +1,2 @@
+Model,Feature Group,Number of Features,Mean CV ROC-AUC,CV Standard Deviation,Best Parameters
+Logistic Regression,C,24,0.8527419795866583,0.0016510580195139,{'classifier__C': 0.1}
